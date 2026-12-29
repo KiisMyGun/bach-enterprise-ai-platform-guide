@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiismygun.github.io/bach-enterprise-ai-platform-guide/sitemap.xml
